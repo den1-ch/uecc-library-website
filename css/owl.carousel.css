@@ -157,7 +157,7 @@
 	-webkit-backface-visibility: hidden;
 	transition: -webkit-transform 100ms ease;
 	transition: transform 100ms ease;
-	background: url('../images/owl.video.play.png') no-repeat;
+	background: url('../images/placeholders/owl.video.play.png') no-repeat;
 }
 .owl-carousel .owl-video-play-icon:hover {
 	-webkit-transform: scale(1.3, 1.3);

@@ -1759,7 +1759,7 @@ li.menu-item-has-mega-menu { position: static; }
 	height: 92%;
 	content: '';
 	position: absolute;
-	background: url('../images/books/bookpattren.png') no-repeat;
+	background: url('../images/placeholders/books/bookpattren.png') no-repeat;
 	-webkit-background-size: 100% 100%;
 	-moz-background-size: 100% 100%;
 	-ms-background-size: 100% 100%;
@@ -4034,7 +4034,7 @@ body.tg-comingsoonpage{
 	height:auto;
 	position:static;
 	overflow-x: hidden;
-	background: url(../images/comingsoon-bg.jpg) no-repeat center center fixed;
+	background: url(../images/placeholders/comingsoon-bg.jpg) no-repeat center center fixed;
 	background-size: cover;
 }
 body.tg-comingsoonpage:before{
