@@ -340,6 +340,8 @@ address { font-style: italic; }
 }
 .tg-btnlg { width: 100%;}
 .tg-socialicons {
+	display: none;
+	visibility: hidden;
 	overflow: hidden;
 	list-style: none;
 	text-align:center;
