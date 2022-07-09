@@ -985,6 +985,10 @@ body.tg-comingsoonpage .tg-wrapper{overflow:visible;}
 	white-space: nowrap;
 	text-overflow: ellipsis;
 }
+.tg-header h2  {
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
 .tg-minicarproductdata h6 {
 	margin: 0;
 	font-size: 16px;
