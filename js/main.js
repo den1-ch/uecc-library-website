@@ -1,24 +1,24 @@
 /* -------------------------------------
 		CUSTOM FUNCTION WRITE HERE
 -------------------------------------- */
-$(function(){
-if ($('body').is('.tg-home')){
-var overlay = $('<div id="overlay"></div>');
-overlay.show();
-overlay.appendTo(document.body);
-$('.popup-onload').show();
-$('.close').click(function(){
-$('.popup-onload').hide();
-overlay.appendTo(document.body).remove();
-return false;
-});
-
-$('.x').click(function(){
-$('.popup').hide();
-overlay.appendTo(document.body).remove();
-return false;
-});
-}});
+//$(function(){
+//if ($('body').is('.tg-home')){
+//var overlay = $('<div id="overlay"></div>');
+//overlay.show();
+//overlay.appendTo(document.body);
+//$('.popup-onload').show();
+//$('.close').click(function(){
+//$('.popup-onload').hide();
+//overlay.appendTo(document.body).remove();
+//return false;
+//});
+//
+//$('.x').click(function(){
+//$('.popup').hide();
+//overlay.appendTo(document.body).remove();
+//return false;
+//});
+//}});
 
 jQuery(document).on('ready', function() {
 	"use strict";
