@@ -85,21 +85,21 @@ A thorough review of the current website repository reveals that the project was
 - [ ] **Asset cleanup (Planned for later):** Replace all placeholder images (`images/placeholders/*`) with authentic photography of the Ukrainian Library and high-resolution icons (using Lucide Icons or Tabler Icons SVG).
 
 ### Phase 2: Design & UI/UX Transformation
-- [ ] **Typography & Theme:**
+- [x] **Typography & Theme:** (Added modern Inter and Plus Jakarta Sans Cyrillic web fonts, modern palette variables, and CSS token overrides in `css/modern.css`)
   - Set modern Cyrillic web fonts: primary font **Inter** or **Plus Jakarta Sans**, accent display font **Kyiv Type** or **Playfair Display**.
   - Modern color token palette:
     - Primary: Deep Navy / Ukrainian Indigo (`#0F172A` / `#1E3A8A`)
     - Accent: Warm Wheat / Gold (`#F59E0B` / `#D97706`)
     - Background: Clean Warm White (`#FAFAF9` or `#F8FAFC`)
     - Text: Crisp readable slate (`#1E293B`, secondary `#64748B`)
-- [ ] **Header & Navigation:**
+- [x] **Header & Navigation:** (Sticky backdrop-blur navigation header, styled clean hover/active indicators, modern dropdown cards)
   - Sticky glassmorphic navbar with smooth blur (`backdrop-blur-md`).
   - Clear language toggle if English translation is planned (`UA | EN`).
   - Responsive mobile drawer menu with touch-friendly links.
   - Prominent "Каталог" search bar shortcut and "Години роботи" badge in header.
-- [ ] **Hero Section:**
+- [x] **Hero Section:** (Replaced broken slider with modern hero featuring library imagery, mission badge, quick stat metrics, and CTA action buttons)
   - Replace broken video/owl-carousel slider with a clean hero section: high-quality library photo, clear mission headline, and action buttons (*"Переглянути каталог"*, *"Як стати читачем"*).
-- [ ] **Footer:**
+- [x] **Footer:** (Deep slate palette with accent borders, organized schedule, address, contact details, and clean navigation)
   - Clean 4-column modern layout: About & Logo, Quick Links, Working Hours & Location, Social Community Links (Facebook, Instagram, Telegram).
 
 ### Phase 3: Book Catalog Revamp (`books.html`)
