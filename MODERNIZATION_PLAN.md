@@ -70,8 +70,8 @@ A thorough review of the current website repository reveals that the project was
 ## 4. Detailed Improvement Plan
 
 ### Phase 1: Site Cleanup & Content Inventory
-- [ ] **Prune dead template files:** Remove unused eCommerce demo pages (`products.html`, `productdetail.html`, `template-page.html`, `comingsoon.html`, etc.).
-- [ ] **Establish canonical site map:**
+- [x] **Prune dead template files:** (Completed: deleted 9 unused demo files and cleaned markup) Remove unused eCommerce demo pages (`products.html`, `productdetail.html`, `template-page.html`, `comingsoon.html`, etc.).
+- [x] **Establish canonical site map:** (Completed: unified header navbar, dropdowns, and footers across all active pages + connected books.html)
   - **Головна (Home):** Welcome hero, mission statement, quick stats, featured books/new arrivals, library hours & location snapshot.
   - **Каталог (Catalog):** Full searchable & filterable book catalog with category filters and pagination/virtual scrolling.
   - **Членство (Membership):** How to join, membership benefits, reader card registration process.
@@ -82,7 +82,7 @@ A thorough review of the current website repository reveals that the project was
     - *Бібліотека сьогодні (Today)*
     - *Рада бібліотеки (Library Board / Team)*
   - **Зв'язок (Contact):** Interactive Google / Apple Maps embed, library address, opening hours, contact form, and social media links.
-- [ ] **Asset cleanup:** Replace all placeholder images (`images/placeholders/*`) with authentic photography of the Ukrainian Library and high-resolution icons (using Lucide Icons or Tabler Icons SVG).
+- [ ] **Asset cleanup (Planned for later):** Replace all placeholder images (`images/placeholders/*`) with authentic photography of the Ukrainian Library and high-resolution icons (using Lucide Icons or Tabler Icons SVG).
 
 ### Phase 2: Design & UI/UX Transformation
 - [ ] **Typography & Theme:**
