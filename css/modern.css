@@ -772,9 +772,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .tg-footer .tg-contactinfo li {
   display: flex !important;
-  align-items: center !important;
+  align-items: flex-start !important;
   gap: 12px !important;
-  margin-bottom: 12px !important;
+  margin-bottom: 14px !important;
   padding-bottom: 0 !important;
   float: none !important;
   width: 100% !important;
@@ -795,7 +795,7 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 8px !important;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
   flex-shrink: 0 !important;
-  margin: 0 !important;
+  margin-top: 2px !important;
 }
 
 .tg-footer .tg-contactinfo address,
@@ -803,13 +803,14 @@ h1, h2, h3, h4, h5, h6 {
   width: auto !important;
   display: block !important;
   margin: 0 !important;
-  line-height: 1.4 !important;
+  line-height: 1.5 !important;
   font-size: 13px !important;
   font-style: normal !important;
 }
 
 .tg-footer .tg-contactinfo address span em,
 .tg-footer .tg-contactinfo li span em {
+  display: block !important;
   color: #475569 !important;
   font-style: normal !important;
 }
@@ -817,6 +818,13 @@ h1, h2, h3, h4, h5, h6 {
 .tg-footer .tg-contactinfo address span em:first-child {
   color: #0f172a !important;
   font-weight: 700 !important;
+}
+
+.tg-footer .tg-contactinfo li:nth-child(3) span em:first-child {
+  font-weight: 700 !important;
+  color: #0f172a !important;
+  letter-spacing: 0.5px !important;
+  margin-bottom: 2px !important;
 }
 
 .tg-footer .tg-contactinfo li span em a {
