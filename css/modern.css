@@ -859,12 +859,36 @@ body.footer-variant-1 .tg-footer .tg-footerarea {
   background: #f8fafc !important;
 }
 
-body.footer-variant-1 .tg-footer .tg-widgettitle h3 {
-  color: #0f172a !important;
+/* Universal footer column headers standardization */
+.tg-footer .footer-col-title,
+.tg-footer .tg-widgettitle h3,
+body.footer-variant-1 .tg-footer .footer-col-title,
+body.footer-variant-1 .tg-footer .tg-widgettitle h3,
+body.footer-variant-2 .tg-footer .footer-col-title,
+body.footer-variant-2 .tg-footer .tg-widgettitle h3,
+body.footer-variant-3 .tg-footer .footer-col-title,
+body.footer-variant-3 .tg-footer .tg-widgettitle h3 {
+  font-family: 'Plus Jakarta Sans', var(--font-sans) !important;
   font-size: 17px !important;
-  font-weight: 700 !important;
+  font-weight: 800 !important;
+  line-height: 1.3 !important;
   letter-spacing: -0.2px !important;
-  margin-bottom: 20px !important;
+  text-transform: none !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  padding: 0 !important;
+}
+
+body.footer-variant-1 .tg-footer .footer-col-title,
+body.footer-variant-1 .tg-footer .tg-widgettitle h3,
+body.footer-variant-3 .tg-footer .footer-col-title,
+body.footer-variant-3 .tg-footer .tg-widgettitle h3 {
+  color: #0f172a !important;
+}
+
+body.footer-variant-2 .tg-footer .footer-col-title,
+body.footer-variant-2 .tg-footer .tg-widgettitle h3 {
+  color: #f8fafc !important;
 }
 
 body.footer-variant-1 .tg-footer .tg-contactinfo li {
