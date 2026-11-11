@@ -47,7 +47,7 @@ h1, h2, h3, h4, h5, h6 {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.96) !important;
+  background: rgba(255, 255, 255, 0.98) !important;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 2px solid var(--color-primary);
@@ -63,28 +63,7 @@ h1, h2, h3, h4, h5, h6 {
 #tg-nav {
   margin: 0 !important;
   padding: 0 !important;
-}
-
-#tg-navigation {
-  padding: 0 !important;
-}
-
-#tg-navigation > ul {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-#tg-navigation > ul > li {
-  float: none !important;
-  display: inline-block;
-}
-
-#tg-navigation > ul > li.menu-item-has-mega-menu {
-  margin-right: auto;
+  position: relative;
 }
 
 .tg-logo {
@@ -99,35 +78,172 @@ h1, h2, h3, h4, h5, h6 {
   transition: transform 0.2s ease;
 }
 
-.tg-logo:hover img {
-  transform: scale(1.02);
+/* Modern Hamburger Toggle Button */
+.navbar-toggle {
+  display: none;
+  background: transparent !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 8px 10px !important;
+  margin: 14px 0 !important;
+  float: right !important;
 }
 
-#tg-navigation > ul > li > a {
-  color: var(--color-text-main) !important;
-  font-weight: 600 !important;
-  font-size: 14px !important;
-  padding: 22px 14px !important;
-  text-transform: none !important;
-  display: block;
-  position: relative;
-  transition: color 0.2s ease;
+.navbar-toggle:hover,
+.navbar-toggle:focus {
+  background: var(--color-primary-subtle) !important;
+  border-color: var(--color-primary) !important;
 }
 
-#tg-navigation > ul > li > a:hover,
-#tg-navigation > ul > li.current-menu-item > a {
-  color: var(--color-primary) !important;
+.navbar-toggle .icon-bar {
+  background-color: #1f2937 !important;
+  height: 2px !important;
+  border-radius: 2px !important;
+  transition: all 0.2s ease;
 }
 
-#tg-navigation > ul > li.current-menu-item > a::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 14px;
-  right: 14px;
-  height: 3px;
-  background: var(--color-primary);
-  border-radius: 3px 3px 0 0;
+/* Desktop Navigation (>= 992px) */
+@media (min-width: 992px) {
+  .navbar-header {
+    display: none !important;
+  }
+
+  #tg-navigation {
+    display: block !important;
+    padding: 0 !important;
+  }
+
+  #tg-navigation > ul {
+    display: flex !important;
+    align-items: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+  }
+
+  #tg-navigation > ul > li {
+    float: none !important;
+    display: inline-block !important;
+  }
+
+  #tg-navigation > ul > li.menu-item-has-mega-menu {
+    margin-right: auto !important;
+  }
+
+  #tg-navigation > ul > li > a {
+    color: var(--color-text-main) !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    padding: 20px 12px !important;
+    text-transform: none !important;
+    display: block !important;
+    position: relative !important;
+    transition: color 0.2s ease;
+  }
+
+  #tg-navigation > ul > li > a:hover,
+  #tg-navigation > ul > li.current-menu-item > a {
+    color: var(--color-primary) !important;
+  }
+
+  #tg-navigation > ul > li.current-menu-item > a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 12px;
+    right: 12px;
+    height: 3px;
+    background: var(--color-primary);
+    border-radius: 3px 3px 0 0;
+  }
+}
+
+/* Mobile & Tablet Navigation (< 992px) */
+@media (max-width: 991px) {
+  .navbar-header {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .navbar-toggle {
+    display: block !important;
+  }
+
+  /* Keep logo visible in header row next to toggle */
+  #tg-nav {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 60px;
+  }
+
+  #tg-nav .navbar-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  #tg-navigation.collapse {
+    display: none !important;
+  }
+
+  #tg-navigation.collapse.in,
+  #tg-navigation.collapsing {
+    display: block !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    border: 1px solid var(--color-border) !important;
+    border-radius: var(--radius-md) !important;
+    box-shadow: var(--shadow-lg) !important;
+    padding: 10px 16px 16px 16px !important;
+    margin: 8px 0 16px 0 !important;
+    position: static !important;
+  }
+
+  #tg-navigation > ul {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+  }
+
+  #tg-navigation > ul > li {
+    display: block !important;
+    width: 100% !important;
+    border-bottom: 1px solid var(--color-border) !important;
+  }
+
+  #tg-navigation > ul > li.menu-item-has-mega-menu {
+    display: none !important; /* Hide logo inside collapsed list */
+  }
+
+  #tg-navigation > ul > li > a {
+    display: block !important;
+    padding: 12px 6px !important;
+    color: var(--color-text-main) !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+  }
+
+  #tg-navigation > ul > li > a:hover {
+    color: var(--color-primary) !important;
+  }
+
+  #tg-navigation ul.sub-menu {
+    display: block !important;
+    position: static !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 4px 0 8px 14px !important;
+    background: transparent !important;
+  }
+
+  #tg-navigation ul.sub-menu li a {
+    padding: 8px 10px !important;
+    font-size: 14px !important;
+    color: var(--color-text-muted) !important;
+  }
 }
 
 /* Modern Dropdown Menu */
@@ -341,39 +457,4 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary) !important;
 }
 
-/* Mobile responsive adjustments */
-@media (max-width: 991px) {
-  #tg-navigation {
-    background: #ffffff;
-    border-radius: var(--radius-md);
-    margin-top: 10px;
-    box-shadow: var(--shadow-lg);
-    border: 1px solid var(--color-border);
-  }
-  
-  #tg-navigation > ul {
-    display: block !important;
-  }
-  
-  #tg-navigation > ul > li {
-    display: block !important;
-    border-bottom: 1px solid var(--color-border);
-  }
-  
-  #tg-navigation > ul > li > a {
-    padding: 12px 16px !important;
-  }
-  
-  .modern-hero {
-    min-height: auto;
-    padding: 70px 0 80px 0;
-  }
-  
-  .modern-hero h1 {
-    font-size: 32px !important;
-  }
-  
-  .hero-stats-bar {
-    gap: 24px;
-  }
-}
+
