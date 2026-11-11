@@ -1131,3 +1131,153 @@ body.footer-variant-2 .tg-footer .tg-copyright {
   border: 0;
   display: block;
 }
+
+/* --------------------------------------------------------------------------
+   VARIANT 3: "3-Column Balanced Modern Grid" (Dedicated Schedule & Contact Col)
+   body.footer-variant-3
+   -------------------------------------------------------------------------- */
+body.footer-variant-3 .tg-footer {
+  background: #ffffff !important;
+  border-top: 2px solid #e2e8f0 !important;
+  color: #334155 !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-footerarea {
+  background: #f8fafc !important;
+  padding: 40px 0 20px 0 !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-threecolumns {
+  padding: 0 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-3col-about {
+  width: 38% !important;
+  padding-right: 35px !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-3col-hours {
+  width: 32% !important;
+  padding-right: 25px !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-3col-nav {
+  width: 30% !important;
+}
+
+@media (max-width: 991px) {
+  body.footer-variant-3 .tg-footer .footer-3col-about,
+  body.footer-variant-3 .tg-footer .footer-3col-hours,
+  body.footer-variant-3 .tg-footer .footer-3col-nav {
+    width: 100% !important;
+    padding-right: 0 !important;
+    margin-bottom: 30px !important;
+  }
+}
+
+body.footer-variant-3 .tg-footer .footer-col-title {
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  color: #0f172a !important;
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+  letter-spacing: -0.2px !important;
+  text-transform: none !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-hours-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  padding: 20px 22px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-season-badge {
+  display: inline-block !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.8px !important;
+  background: #f0fdf4 !important;
+  color: #166534 !important;
+  padding: 3px 10px !important;
+  border-radius: 9999px !important;
+  border: 1px solid #bbf7d0 !important;
+  margin-bottom: 14px !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-schedule-row {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 6px 0 !important;
+  border-bottom: 1px dashed #e2e8f0 !important;
+  font-size: 13px !important;
+  color: #475569 !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-schedule-row:last-child {
+  border-bottom: none !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-schedule-day {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-schedule-time {
+  font-weight: 700 !important;
+  color: var(--color-primary, #77b748) !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-email-link {
+  margin-top: 15px !important;
+  padding-top: 14px !important;
+  border-top: 1px solid #e2e8f0 !important;
+  font-size: 13px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body.footer-variant-3 .tg-footer .footer-email-link a {
+  color: var(--color-primary, #77b748) !important;
+  font-weight: 700 !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-widgetcontent ul {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 4px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  list-style: none !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-widgetcontent ul li a {
+  color: #475569 !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 6px 0 !important;
+  display: inline-block !important;
+  transition: all 0.2s ease !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-widgetcontent ul li a:hover {
+  color: var(--color-primary, #77b748) !important;
+  transform: translateX(4px) !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-footerbar {
+  background: #ffffff !important;
+  border-top: 1px solid #e2e8f0 !important;
+  padding: 20px 0 !important;
+}
+
+body.footer-variant-3 .tg-footer .tg-copyright {
+  color: #94a3b8 !important;
+  font-size: 13px !important;
+}
