@@ -274,6 +274,79 @@ h1, h2, h3, h4, h5, h6 {
 
 
 
+
+/* High-Visibility Carousel Navigation Arrows */
+.owl-nav {
+  display: block !important;
+}
+
+.owl-nav .owl-prev,
+.owl-nav .owl-next,
+.owl-nav .tg-btnround,
+.tg-btnround {
+  width: 44px !important;
+  height: 44px !important;
+  line-height: 42px !important;
+  background: #ffffff !important;
+  color: #1f2937 !important;
+  border: 2px solid #d1d5db !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease-in-out !important;
+  opacity: 1 !important;
+}
+
+.owl-nav .owl-prev i,
+.owl-nav .owl-next i,
+.owl-nav .tg-btnround i,
+.tg-btnround i {
+  font-size: 16px !important;
+  color: #1f2937 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  transition: color 0.15s ease, transform 0.15s ease !important;
+}
+
+/* Hover and Active State with Signature Library Green */
+.owl-nav .owl-prev:hover,
+.owl-nav .owl-next:hover,
+.owl-nav .tg-btnround:hover,
+.tg-btnround:hover {
+  background: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 6px 16px rgba(119, 183, 72, 0.4) !important;
+  transform: scale(1.08) !important;
+}
+
+.owl-nav .owl-prev:hover i,
+.owl-nav .owl-next:hover i,
+.owl-nav .tg-btnround:hover i,
+.tg-btnround:hover i {
+  color: #ffffff !important;
+}
+
+/* Hero Carousel Side Arrows */
+.tg-homeslider .owl-nav .tg-btnround {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 2px solid rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25) !important;
+}
+
+.tg-homeslider .owl-nav .tg-btnround.tg-btnprev {
+  left: 24px !important;
+}
+
+.tg-homeslider .owl-nav .tg-btnround.tg-btnnext {
+  right: 24px !important;
+}
+
 /* Responsive Header Banner */
 .container > h1:first-child,
 .tg-home .container > h1 {
