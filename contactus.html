@@ -341,15 +341,46 @@
 	<script src="js/appear.js"></script>
 	<script src="js/main.js"></script>
 	<script>
-	// Handle Contact Form AJAX Submission with graceful feedback
+	// Handle Contact Form AJAX Submission with graceful feedback and multi-layer bot spam protection
 	(function() {
 		var form = document.getElementById('tg-contact-form');
 		var status = document.getElementById('tg-form-status');
 		var btn = document.getElementById('tg-btn-send');
 		if (!form) return;
 
+		// Track page load time to block instant automated bot submissions (< 3 seconds)
+		var pageLoadedAt = Date.now();
+		var minSubmitSeconds = 3;
+
+		// 5-minute cooldown per device/browser using localStorage
+		var COOLDOWN_KEY = 'uecc_contact_last_submission';
+		var COOLDOWN_MS = 5 * 60 * 1000; // 5 minutes
+
 		form.addEventListener('submit', function(e) {
 			e.preventDefault();
+
+			// 1. Instant bot check: humans take > 3 seconds to write and review a message
+			var elapsedSeconds = (Date.now() - pageLoadedAt) / 1000;
+			if (elapsedSeconds < minSubmitSeconds) {
+				status.style.display = 'inline-block';
+				status.style.color = '#b91c1c';
+				status.textContent = 'Будь ласка, зачекайте кілька секунд перед надсиланням.';
+				return;
+			}
+
+			// 2. Cooldown check: prevent flood spamming (5 minutes cooldown)
+			var lastSubmission = localStorage.getItem(COOLDOWN_KEY);
+			if (lastSubmission) {
+				var diff = Date.now() - parseInt(lastSubmission, 10);
+				if (diff < COOLDOWN_MS) {
+					var remainingMinutes = Math.ceil((COOLDOWN_MS - diff) / 60000);
+					status.style.display = 'inline-block';
+					status.style.color = '#d97706';
+					status.textContent = 'Ви вже надіслали повідомлення. Наступне можна надіслати через ' + remainingMinutes + ' хв.';
+					return;
+				}
+			}
+
 			btn.disabled = true;
 			btn.style.opacity = '0.7';
 			status.style.display = 'inline-block';
@@ -365,6 +396,9 @@
 				}
 			}).then(function(response) {
 				if (response.ok) {
+					// Record timestamp of successful submission for 5-minute cooldown
+					localStorage.setItem(COOLDOWN_KEY, Date.now().toString());
+
 					status.style.color = '#15803d';
 					status.textContent = 'Дякуємо! Ваше повідомлення надіслано.';
 					form.reset();
