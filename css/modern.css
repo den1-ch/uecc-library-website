@@ -367,6 +367,30 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+
+/* Balanced Section Spacing & Remove Empty Padding */
+.tg-sectionspace {
+  padding: 40px 0 !important;
+}
+
+/* Remove 100px stacked gaps around carousel sections */
+.tg-pickedbyauthor {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.tg-pickedbyauthor .tg-postbook {
+  margin: 10px 0 15px 0 !important;
+}
+
+.tg-pickedbyauthorslider .owl-nav {
+  top: -65px !important;
+}
+
+.tg-postslider .owl-nav {
+  top: -65px !important;
+}
+
 /* Clean & Minimalist Section Headings (No partial underline) */
 .tg-sectionhead {
   width: 100% !important;
