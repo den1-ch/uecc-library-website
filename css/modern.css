@@ -426,7 +426,7 @@ h1, h2, h3, h4, h5, h6 {
   border-color: var(--color-primary) !important;
 }
 
-/* Fixed uniform cover image ratio */
+/* Clean, Fully Visible Book Covers (Never Cut) */
 .tg-featureimg {
   width: 100% !important;
   padding: 12px 12px 0 12px !important;
@@ -435,22 +435,49 @@ h1, h2, h3, h4, h5, h6 {
 
 .tg-bookimg {
   width: 100% !important;
-  height: 220px !important;
+  height: 260px !important;
   position: relative;
   overflow: hidden;
   border-radius: var(--radius-sm);
-  background-color: #f3f4f6;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: #f8fafc !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
 }
 
-.tg-frontcover,
-.tg-frontcover img {
+.tg-frontcover {
   width: 100% !important;
   height: 100% !important;
-  object-fit: cover !important;
-  display: block;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.tg-frontcover img {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: auto !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+}
+
+/* Ensure Carousel covers in 'Рекомендовані нами' are not clipped */
+.tg-pickedbyauthorslider .tg-bookimg {
+  height: 270px !important;
+  background: transparent !important;
+}
+
+.tg-pickedbyauthorslider .tg-featureimg {
+  border-bottom: none !important;
+  padding: 16px 16px 0 16px !important;
+}
+
+.tg-pickedbyauthorslider .tg-postbook {
+  background: #ffffff !important;
 }
 
 .tg-backcover {
