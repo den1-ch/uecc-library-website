@@ -141,29 +141,7 @@
 								</div>
 							</div>
 							<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-<!--								<form class="tg-formtheme tg-formcontactus">-->
-<!--									<fieldset>-->
-<!--										<div class="form-group">-->
-<!--											<input type="text" name="first-name" class="form-control" placeholder="Імя*">-->
-<!--										</div>-->
-<!--										<div class="form-group">-->
-<!--											<input type="text" name="last-name" class="form-control" placeholder="Прізвище*">-->
-<!--										</div>-->
-<!--										<div class="form-group">-->
-<!--											<input type="email" name="email" class="form-control" placeholder="email*">-->
-<!--										</div>-->
-<!--										<div class="form-group">-->
-<!--											<input type="text" name="subject" class="form-control" placeholder="Тема (optional)">-->
-<!--										</div>-->
-<!--										<div class="form-group tg-hastextarea">-->
-<!--											<textarea placeholder="Коментар"></textarea>-->
-<!--										</div>-->
-<!--										<div class="form-group">-->
-<!--											<button type="Надіслати" class="tg-btn tg-active">Submit</button>-->
-<!--										</div>-->
-<!--									</fieldset>-->
-<!--								</form>-->
-								<div class="tg-contactdetail">
+								<div class="tg-contactdetail" style="margin-bottom: 30px;">
 									<div class="tg-sectionhead">
 										<h2>Зворотній зв'язок</h2>
 									</div>
@@ -179,7 +157,7 @@
 										<li>
 											<i class="icon-phone-handset"></i>
 											<span>
-												<em>215-663-5792</em>
+												<em><a href="tel:215-663-5792">215-663-5792</a></em>
 											</span>
 										</li>
 										<li>
@@ -198,13 +176,42 @@
 											</span>
 										</li>
 									</ul>
-									<ul class="tg-socialicons">
-										<li class="tg-facebook"><a href="javascript:void(0);"><i class="fa fa-facebook"></i></a></li>
-										<li class="tg-twitter"><a href="javascript:void(0);"><i class="fa fa-twitter"></i></a></li>
-										<li class="tg-linkedin"><a href="javascript:void(0);"><i class="fa fa-linkedin"></i></a></li>
+								</div>
 
-										<li class="tg-rss"><a href="javascript:void(0);"><i class="fa fa-rss"></i></a></li>
-									</ul>
+								<div class="tg-contactform-wrapper" style="background: #ffffff; padding: 25px 28px; border-radius: 12px; border: 1px solid #e5e7eb; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+									<h3 style="margin-top: 0; margin-bottom: 18px; font-size: 20px; font-weight: 700; color: #1e293b;">Напишіть нам повідомлення</h3>
+									<form id="tg-contact-form" action="https://formspree.io/f/biblioteka@ueccphila.org" method="POST" class="tg-formtheme tg-formcontactus" style="margin: 0;">
+										<fieldset style="border: none; padding: 0; margin: 0;">
+											<div class="row">
+												<div class="col-xs-12 col-sm-6">
+													<div class="form-group" style="margin-bottom: 15px;">
+														<label for="contact-name" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Ваше ім'я *</label>
+														<input type="text" id="contact-name" name="name" class="form-control" placeholder="Олена Шевченко" required style="border-radius: 8px; border: 1px solid #cbd5e1; height: 44px; box-shadow: none;">
+													</div>
+												</div>
+												<div class="col-xs-12 col-sm-6">
+													<div class="form-group" style="margin-bottom: 15px;">
+														<label for="contact-email" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Ваш Email *</label>
+														<input type="email" id="contact-email" name="email" class="form-control" placeholder="name@example.com" required style="border-radius: 8px; border: 1px solid #cbd5e1; height: 44px; box-shadow: none;">
+													</div>
+												</div>
+											</div>
+											<div class="form-group" style="margin-bottom: 15px;">
+												<label for="contact-subject" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Тема</label>
+												<input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Запитання щодо книг, членства або передачі літератури" style="border-radius: 8px; border: 1px solid #cbd5e1; height: 44px; box-shadow: none;">
+											</div>
+											<div class="form-group tg-hastextarea" style="margin-bottom: 20px;">
+												<label for="contact-message" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Ваше повідомлення *</label>
+												<textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Будь ласка, вкажіть деталі вашого запитання чи пропозиції..." required style="border-radius: 8px; border: 1px solid #cbd5e1; box-shadow: none; resize: vertical;"></textarea>
+											</div>
+											<!-- Antispam honeypot -->
+											<input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off">
+											<div class="form-group" style="margin-bottom: 0;">
+												<button type="submit" id="tg-btn-send" class="tg-btn tg-active" style="background: #77b748; color: #fff; border: none; border-radius: 8px; font-weight: 700; padding: 12px 30px; letter-spacing: 0.5px; transition: background 0.2s ease;">Надіслати повідомлення</button>
+												<span id="tg-form-status" style="margin-left: 15px; font-weight: 600; font-size: 14px; display: none;"></span>
+											</div>
+										</fieldset>
+									</form>
 								</div>
 							</div>
 						</div>
@@ -320,42 +327,6 @@
 	*************************************-->
 	<script src="js/vendor/jquery-library.js"></script>
 	<script src="js/vendor/bootstrap.min.js"></script>
-	<script>
-  (g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=m.querySelector("script[nonce]")?.nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({
-    key: "AIzaSyAxkNw7h9I_I6J5uOqY4tyHO0OWUYxN5tg",
-    v: "weekly",
-    // Use the 'v' parameter to indicate the version to use (weekly, beta, alpha, etc.).
-    // Add other bootstrap parameters as needed, using camel case.
-  });
-
-  // Initialize and add the map
-let map;
-
-async function initMap() {
-  // The location of Uluru
-  const position = { lat: 40.088, lng: -75.096 };
-  // Request needed libraries.
-  //@ts-ignore
-  const { Map } = await google.maps.importLibrary("maps");
-  const { AdvancedMarkerElement } = await google.maps.importLibrary("marker");
-
-  // The map, centered at Uluru
-  map = new Map(document.getElementById("map"), {
-    zoom: 4,
-    center: position,
-    mapId: "DEMO_MAP_ID",
-  });
-
-  // The marker, positioned at Uluru
-  const marker = new AdvancedMarkerElement({
-    map: map,
-    position: position,
-    title: "Uluru",
-  });
-}
-
-initMap();
-</script>
 	<script src="js/owl.carousel.min.js"></script>
 	<script src="js/jquery.vide.min.js"></script>
 	<script src="js/countdown.js"></script>
@@ -363,7 +334,58 @@ initMap();
 	<script src="js/parallax.js"></script>
 	<script src="js/countTo.js"></script>
 	<script src="js/appear.js"></script>
-	<script src="js/gmap3.js"></script>
 	<script src="js/main.js"></script>
+	<script>
+	// Handle Contact Form AJAX Submission with graceful feedback
+	(function() {
+		var form = document.getElementById('tg-contact-form');
+		var status = document.getElementById('tg-form-status');
+		var btn = document.getElementById('tg-btn-send');
+		if (!form) return;
+
+		form.addEventListener('submit', function(e) {
+			e.preventDefault();
+			btn.disabled = true;
+			btn.style.opacity = '0.7';
+			status.style.display = 'inline-block';
+			status.style.color = '#64748b';
+			status.textContent = 'Надсилання...';
+
+			var data = new FormData(form);
+			fetch(form.action, {
+				method: form.method,
+				body: data,
+				headers: {
+					'Accept': 'application/json'
+				}
+			}).then(function(response) {
+				if (response.ok) {
+					status.style.color = '#15803d';
+					status.textContent = 'Дякуємо! Ваше повідомлення надіслано.';
+					form.reset();
+					btn.disabled = false;
+					btn.style.opacity = '1';
+				} else {
+					response.json().then(function(data) {
+						if (Object.hasOwn(data, 'errors')) {
+							status.style.color = '#b91c1c';
+							status.textContent = data["errors"].map(function(error) { return error["message"]; }).join(", ");
+						} else {
+							status.style.color = '#b91c1c';
+							status.textContent = 'Помилка при надсиланні. Спробуйте ще раз.';
+						}
+						btn.disabled = false;
+						btn.style.opacity = '1';
+					});
+				}
+			}).catch(function(error) {
+				status.style.color = '#b91c1c';
+				status.textContent = 'Помилка мережі. Спробуйте пізніше або напишіть на email.';
+				btn.disabled = false;
+				btn.style.opacity = '1';
+			});
+		});
+	})();
+	</script>
 </body>
 </html>
