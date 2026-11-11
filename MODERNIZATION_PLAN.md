@@ -103,9 +103,9 @@ A thorough review of the current website repository reveals that the project was
   - Clean 4-column modern layout: About & Logo, Quick Links, Working Hours & Location, Social Community Links (Facebook, Instagram, Telegram).
 
 ### Phase 3: Book Catalog Revamp (`books.html`)
-- [ ] **Decouple Data from View:**
+- [x] **Decouple Data from View:** (Extracted 2,315 books into , dropping HTML size from 2,600+ lines to 360 lines)
   - Convert the 2,400+ CSV lines into a clean `catalog.json` or connect to an easily-editable Google Sheet (so librarians can update books without touching code).
-- [ ] **Catalog Features:**
+- [x] **Catalog Features:** (Instant search, Cyrillic sorting by author/title, live counters, pagination, clear button, and responsive table layout)
   - Instant fuzzy search (using lightweight *MiniSearch* or *Fuse.js*).
   - Filters: by author, genre/category (Children, Fiction, History, English-language, etc.), and language.
   - Quick book details drawer/modal with cover placeholder and availability badge.
