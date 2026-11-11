@@ -1316,3 +1316,132 @@ body.footer-variant-3 .tg-footer .tg-copyright {
   color: #94a3b8 !important;
   font-size: 13px !important;
 }
+
+/* ==========================================================================
+   COLOR SCHEME THEMES & LIVE SWITCHER
+   ========================================================================== */
+
+/* Theme 1: Emerald & Sage (Modern Ukrainian Botanical / Fresh Nature) */
+body.theme-emerald {
+  --color-primary: #10b981 !important;
+  --color-primary-dark: #059669 !important;
+  --color-primary-darker: #064e3b !important;
+  --color-primary-light: #34d399 !important;
+  --color-primary-subtle: #ecfdf5 !important;
+  --color-accent: #f59e0b !important;
+  --color-accent-hover: #d97706 !important;
+  --color-bg-light: #f8fafc !important;
+}
+
+/* Theme 2: Kyiv Indigo & Warm Gold (National Ukrainian Modern Academic) */
+body.theme-indigo {
+  --color-primary: #2563eb !important;
+  --color-primary-dark: #1d4ed8 !important;
+  --color-primary-darker: #1e3a8a !important;
+  --color-primary-light: #60a5fa !important;
+  --color-primary-subtle: #eff6ff !important;
+  --color-accent: #f59e0b !important;
+  --color-accent-hover: #d97706 !important;
+  --color-bg-light: #f8fafc !important;
+}
+
+/* Theme 3: Deep Terracotta & Amber (Warm Heritage Editorial & Archival) */
+body.theme-terracotta {
+  --color-primary: #c2410c !important;
+  --color-primary-dark: #9a3412 !important;
+  --color-primary-darker: #431407 !important;
+  --color-primary-light: #ea580c !important;
+  --color-primary-subtle: #fff7ed !important;
+  --color-accent: #d97706 !important;
+  --color-accent-hover: #b45309 !important;
+  --color-bg-light: #fafaf9 !important;
+}
+
+/* General dynamic rules binding elements to --color-primary */
+.tg-btn,
+.tg-btn.tg-active,
+button.tg-btn,
+.tg-themetagbox .tg-themetag,
+.tg-btnbacktotop,
+#tg-btnbacktotop,
+.footer-season-badge {
+  background-color: var(--color-primary) !important;
+}
+
+.tg-btn:hover,
+#tg-btnbacktotop:hover {
+  background-color: var(--color-primary-dark) !important;
+}
+
+.tg-navigation > ul > li:hover > a,
+.tg-navigation > ul > li.current-menu-item > a,
+.tg-navigation > ul > li.active > a,
+.tg-breadcrumb li.tg-active,
+.tg-breadcrumb li a:hover,
+.tg-bookwriter a:hover,
+.tg-booktitle h3 a:hover,
+.tg-footer .tg-contactinfo li span em a,
+.tg-footer .footer-email-link a,
+.tg-footer .tg-widgetcontent ul li a:hover,
+.contact-info-text a {
+  color: var(--color-primary) !important;
+}
+
+.tg-footer .tg-widgetcontent ul li:before,
+.contact-hero-banner {
+  border-color: var(--color-primary) !important;
+}
+
+.tg-footer .tg-contactinfo li > i,
+.contact-info-icon {
+  color: var(--color-primary) !important;
+  background-color: var(--color-primary-subtle) !important;
+}
+
+.contact-form-panel .form-control:focus {
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 0 3px var(--color-primary-subtle) !important;
+}
+
+/* Live Theme Switcher Pill in Header */
+.theme-palette-toggle {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  padding: 6px 14px !important;
+  margin-top: 12px !important;
+  margin-left: 10px !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 9999px !important;
+  color: #1e293b !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06) !important;
+  transition: all 0.2s ease !important;
+}
+
+.theme-palette-toggle:hover {
+  background: #f8fafc !important;
+  border-color: var(--color-primary) !important;
+  transform: translateY(-1px) !important;
+}
+
+.theme-palette-dot {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50% !important;
+  background: var(--color-primary) !important;
+  display: inline-block !important;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.8) !important;
+}
+
+.theme-palette-badge {
+  background: var(--color-primary) !important;
+  color: #ffffff !important;
+  padding: 2px 8px !important;
+  border-radius: 9999px !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+}
