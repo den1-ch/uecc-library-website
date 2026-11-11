@@ -341,65 +341,6 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary) !important;
 }
 
-/* Modern Footer with Green Accents */
-.tg-footer {
-  background: #111827 !important;
-  color: #d1d5db !important;
-  border-top: 1px solid #1f2937;
-}
-
-.tg-footerarea {
-  padding: 55px 0 45px 0 !important;
-}
-
-.tg-footercol .tg-widgettitle h3 {
-  color: #ffffff !important;
-  font-size: 15px !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.05em !important;
-  font-weight: 700 !important;
-  margin-bottom: 20px !important;
-  border-bottom: 2px solid var(--color-primary);
-  display: inline-block;
-  padding-bottom: 4px;
-}
-
-.tg-contactinfo li {
-  color: #9ca3af !important;
-  font-size: 14px !important;
-}
-
-.tg-contactinfo li a {
-  color: var(--color-primary-light) !important;
-}
-
-.tg-contactinfo li a:hover {
-  color: #bbf7d0 !important;
-  text-decoration: underline !important;
-}
-
-.tg-widgetnavigation ul li a {
-  color: #9ca3af !important;
-  transition: color 0.2s ease;
-  font-size: 14px !important;
-}
-
-.tg-widgetnavigation ul li a:hover {
-  color: var(--color-primary-light) !important;
-  padding-left: 4px;
-}
-
-.tg-footerbar {
-  background: #0b0f19 !important;
-  border-top: 1px solid #1f2937;
-  padding: 18px 0 !important;
-}
-
-.tg-copyright {
-  color: #6b7280 !important;
-  font-size: 13px !important;
-}
-
 /* Mobile responsive adjustments */
 @media (max-width: 991px) {
   #tg-navigation {
