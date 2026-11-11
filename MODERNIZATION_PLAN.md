@@ -112,7 +112,7 @@ A thorough review of the current website repository reveals that the project was
   - Unified header/footer matching the rest of the website.
 
 ### Phase 4: Performance, SEO & Modern Standards
-- [ ] **Remove Legacy Polyfills:** Delete Modernizr 2.8, respond.js, and IE conditional logic.
+- [x] **Remove Legacy Polyfills:** (Completed: cleaned Modernizr 2.8, respond.js, and IE conditional comments across all HTML files).
 - [ ] **Image Optimization:** Convert JPG/PNG images to modern WebP / AVIF formats with responsive `srcset` and `loading="lazy"`.
 - [ ] **SEO & Metadata:**
   - Canonical URLs, descriptive titles, localized Open Graph (`og:image`, `og:title`, `og:description`).
