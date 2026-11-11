@@ -474,9 +474,9 @@ h1, h2, h3, h4, h5, h6 {
 
 .tg-blogpost .tg-post figure {
   width: 100% !important;
-  height: 240px !important;
+  height: 330px !important;
   margin: 0 !important;
-  padding: 10px 10px 0 10px !important;
+  padding: 12px 12px 0 12px !important;
   float: none !important;
   border: none !important;
   background: #f8fafc !important;
@@ -484,6 +484,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center !important;
   justify-content: center !important;
   overflow: hidden !important;
+  position: relative !important;
 }
 
 .tg-blogpost .tg-post figure a {
@@ -492,6 +493,7 @@ h1, h2, h3, h4, h5, h6 {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
+  overflow: hidden !important;
 }
 
 .tg-blogpost .tg-post figure img {
@@ -503,7 +505,14 @@ h1, h2, h3, h4, h5, h6 {
   display: block !important;
   margin: auto !important;
   border-radius: var(--radius-sm);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.35s ease !important;
+}
+
+/* Hover Zoom Effect: Image magnifies smoothly when hovered */
+.tg-blogpost .tg-post:hover figure img {
+  transform: scale(1.08) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16) !important;
 }
 
 .tg-blogpost .tg-post .tg-postcontent {
