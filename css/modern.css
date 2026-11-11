@@ -753,10 +753,96 @@ h1, h2, h3, h4, h5, h6 {
   min-height: auto !important;
 }
 
+/* Compact, neatly aligned contact icons in footer next to text */
+.tg-footer .tg-contactinfo {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.tg-footer .tg-contactinfo li {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin-bottom: 12px !important;
+  padding-bottom: 0 !important;
+  float: none !important;
+  width: 100% !important;
+}
+
 .tg-footer .tg-contactinfo li > i {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  font-size: 15px !important;
+  line-height: 30px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 6px !important;
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+}
+
+.tg-footer .tg-contactinfo li address,
+.tg-footer .tg-contactinfo li span {
+  width: auto !important;
+  display: block !important;
+  margin: 0 !important;
+  line-height: 1.4 !important;
+  font-size: 13px !important;
+}
+
+/* Contact Us Page: Compact & aligned card icons */
+.contact-info-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 18px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info-icon {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  border-radius: 8px !important;
+  background: #f0fdf4 !important;
+  color: var(--color-primary, #77b748) !important;
+  font-size: 17px !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+
+.contact-info-text {
+  flex: 1;
+}
+
+.contact-info-text h4 {
+  margin: 0 0 3px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.contact-info-text p,
+.contact-info-text address {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #475569;
+  font-style: normal;
 }
 
 /* --------------------------------------------------------------------------
