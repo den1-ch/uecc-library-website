@@ -119,113 +119,129 @@
 				Main Start
 		*************************************-->
 		<main id="tg-main" class="tg-main tg-haslayout">
-			<!--************************************
-					Contact Us Start
-			*************************************-->
-			<div class="tg-sectionspace tg-haslayout">
+
+			<!-- Hero Banner -->
+			<section class="contact-hero-banner">
 				<div class="container">
 					<div class="row">
-						<div class="tg-contactus">
-							<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-								<div class="tg-sectionhead">
-									<h2>Ми завжди раді допомогти</h2>
-								</div>
-							</div>
-							<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-								<div class="tg-locationmap-wrapper" style="border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border: 1px solid #e5e7eb; margin-bottom: 25px;">
-									<iframe 
-										title="Карта розташування Української Бібліотеки при Осередку"
-										src="https://maps.google.com/maps?q=700%20N%20Cedar%20Rd,%20Jenkintown,%20PA%2019046&t=&z=16&ie=UTF8&iwloc=&output=embed" 
-										width="100%" 
-										height="450" 
-										style="border:0; display:block;" 
-										allowfullscreen="" 
-										loading="lazy" 
-										referrerpolicy="no-referrer-when-downgrade">
-									</iframe>
-								</div>
-							</div>
-							<div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-								<div class="tg-contactdetail" style="margin-bottom: 30px;">
-									<div class="tg-sectionhead">
-										<h2>Зворотній зв'язок</h2>
-									</div>
-									<ul class="tg-contactinfo">
-										<address>
-											<span>
-												<em>Ukrainian Library at UECC</em>
-												<em>Suite #116</em>
-												<em>700 N. Cedar Rd</em>
-												<em>Jenkintown, PA 19046</em>
-											</span>
-										</address>
-										<li>
-											<i class="icon-phone-handset"></i>
-											<span>
-												<em><a href="tel:215-663-5792">215-663-5792</a></em>
-											</span>
-										</li>
-										<li>
-											<i class="icon-clock"></i>
-											<span>
-												<em>ВЕРЕСЕНЬ – ТРАВЕНЬ</em>
-												<em>Понеділок: 15:00 – 19:00</em>
-												<em>Вівторок: 11:00 – 19:00</em>
-												<em>Субота: 10:00 – 14:00</em>
-											</span>
-										</li>
-										<li>
-											<i class="icon-envelope"></i>
-											<span>
-												<em><a href="mailto:biblioteka@ueccphila.org">biblioteka@ueccphila.org</a></em>
-											</span>
-										</li>
-									</ul>
-								</div>
+						<div class="col-xs-12">
+							<h1>Контакти та інформація</h1>
+							<p>Ми завжди раді відповісти на ваші запитання, допомогти підібрати літературу або розповісти, як долучитися до нашої спільноти.</p>
+						</div>
+					</div>
+				</div>
+			</section>
 
-								<div class="tg-contactform-wrapper" style="background: #ffffff; padding: 25px 28px; border-radius: 12px; border: 1px solid #e5e7eb; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
-									<h3 style="margin-top: 0; margin-bottom: 18px; font-size: 20px; font-weight: 700; color: #1e293b;">Напишіть нам повідомлення</h3>
-									<form id="tg-contact-form" action="https://formspree.io/f/biblioteka@ueccphila.org" method="POST" class="tg-formtheme tg-formcontactus" style="margin: 0;">
-										<fieldset style="border: none; padding: 0; margin: 0;">
-											<div class="row">
-												<div class="col-xs-12 col-sm-6">
-													<div class="form-group" style="margin-bottom: 15px;">
-														<label for="contact-name" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Ваше ім'я *</label>
-														<input type="text" id="contact-name" name="name" class="form-control" placeholder="Олена Шевченко" required style="border-radius: 8px; border: 1px solid #cbd5e1; height: 44px; box-shadow: none;">
-													</div>
-												</div>
-												<div class="col-xs-12 col-sm-6">
-													<div class="form-group" style="margin-bottom: 15px;">
-														<label for="contact-email" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Ваш Email *</label>
-														<input type="email" id="contact-email" name="email" class="form-control" placeholder="name@example.com" required style="border-radius: 8px; border: 1px solid #cbd5e1; height: 44px; box-shadow: none;">
-													</div>
-												</div>
-											</div>
-											<div class="form-group" style="margin-bottom: 15px;">
-												<label for="contact-subject" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Тема</label>
-												<input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Запитання щодо книг, членства або передачі літератури" style="border-radius: 8px; border: 1px solid #cbd5e1; height: 44px; box-shadow: none;">
-											</div>
-											<div class="form-group tg-hastextarea" style="margin-bottom: 20px;">
-												<label for="contact-message" style="font-weight: 600; font-size: 13px; color: #475569; margin-bottom: 5px; display: block;">Ваше повідомлення *</label>
-												<textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Будь ласка, вкажіть деталі вашого запитання чи пропозиції..." required style="border-radius: 8px; border: 1px solid #cbd5e1; box-shadow: none; resize: vertical;"></textarea>
-											</div>
-											<!-- Antispam honeypot -->
-											<input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off">
-											<div class="form-group" style="margin-bottom: 0;">
-												<button type="submit" id="tg-btn-send" class="tg-btn tg-active" style="background: #77b748; color: #fff; border: none; border-radius: 8px; font-weight: 700; padding: 12px 30px; letter-spacing: 0.5px; transition: background 0.2s ease;">Надіслати повідомлення</button>
-												<span id="tg-form-status" style="margin-left: 15px; font-weight: 600; font-size: 14px; display: none;"></span>
-											</div>
-										</fieldset>
-									</form>
-								</div>
+			<div class="container">
+				<!-- Highlight Cards Row -->
+				<div class="row contact-cards-row">
+					<div class="col-xs-12 col-sm-4" style="margin-bottom: 15px;">
+						<div class="contact-info-card">
+							<div class="contact-info-icon"><i class="icon-apartment"></i></div>
+							<div class="contact-info-text">
+								<h4>Наша адреса</h4>
+								<address>
+									Ukrainian Library at UECC<br>
+									Suite #116, 700 N. Cedar Rd<br>
+									Jenkintown, PA 19046
+								</address>
+							</div>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-4" style="margin-bottom: 15px;">
+						<div class="contact-info-card">
+							<div class="contact-info-icon"><i class="icon-clock"></i></div>
+							<div class="contact-info-text">
+								<h4>Години роботи (Вер–Тра)</h4>
+								<p>
+									<strong>Понеділок:</strong> 15:00 – 19:00<br>
+									<strong>Вівторок:</strong> 11:00 – 19:00<br>
+									<strong>Субота:</strong> 10:00 – 14:00
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-4" style="margin-bottom: 15px;">
+						<div class="contact-info-card">
+							<div class="contact-info-icon"><i class="icon-envelope"></i></div>
+							<div class="contact-info-text">
+								<h4>Зв'язатися з нами</h4>
+								<p>
+									Телефон: <a href="tel:215-663-5792">215-663-5792</a><br>
+									Email: <a href="mailto:biblioteka@ueccphila.org">biblioteka@ueccphila.org</a>
+								</p>
 							</div>
 						</div>
 					</div>
 				</div>
+
+				<!-- Main Interactive Grid: Form & Map Side by Side -->
+				<div class="row contact-main-grid">
+					<!-- Form Panel -->
+					<div class="col-xs-12 col-md-6" style="margin-bottom: 30px;">
+						<div class="contact-form-panel">
+							<h3>Напишіть нам</h3>
+							<p class="subhead">Заповніть форму нижче, і ми зв'яжемося з вами найближчим часом.</p>
+
+							<form id="tg-contact-form" action="https://formspree.io/f/biblioteka@ueccphila.org" method="POST" class="tg-formtheme" style="margin: 0;">
+								<fieldset style="border: none; padding: 0; margin: 0;">
+									<div class="row">
+										<div class="col-xs-12 col-sm-6">
+											<div class="form-group">
+												<label for="contact-name">Ваше ім'я *</label>
+												<input type="text" id="contact-name" name="name" class="form-control" placeholder="Олена Шевченко" required>
+											</div>
+										</div>
+										<div class="col-xs-12 col-sm-6">
+											<div class="form-group">
+												<label for="contact-email">Ваш Email *</label>
+												<input type="email" id="contact-email" name="email" class="form-control" placeholder="name@example.com" required>
+											</div>
+										</div>
+									</div>
+
+									<div class="form-group">
+										<label for="contact-subject">Тема звернення</label>
+										<input type="text" id="contact-subject" name="subject" class="form-control" placeholder="Запитання щодо книг, членства або передачі літератури">
+									</div>
+
+									<div class="form-group">
+										<label for="contact-message">Ваше повідомлення *</label>
+										<textarea id="contact-message" name="message" class="form-control" placeholder="Будь ласка, вкажіть деталі вашого запитання чи пропозиції..." required></textarea>
+									</div>
+
+									<!-- Honeypot anti-spam -->
+									<input type="text" name="_gotcha" style="display:none !important;" tabindex="-1" autocomplete="off">
+
+									<div class="form-group" style="margin-top: 10px; margin-bottom: 0;">
+										<button type="submit" id="tg-btn-send" class="tg-btn tg-active" style="background: #77b748; color: #fff; border: none; border-radius: 8px; font-weight: 700; padding: 12px 32px; letter-spacing: 0.5px; transition: background 0.2s ease;">Надіслати повідомлення</button>
+										<span id="tg-form-status" style="margin-left: 15px; font-weight: 600; font-size: 14px; display: none;"></span>
+									</div>
+								</fieldset>
+							</form>
+						</div>
+					</div>
+
+					<!-- Map Panel -->
+					<div class="col-xs-12 col-md-6" style="margin-bottom: 30px;">
+						<div class="contact-map-panel">
+							<div class="contact-map-header">
+								<h3>Як нас знайти</h3>
+								<p>Український Освітньо-Культурний Центр (UECC) • Кімната #116</p>
+							</div>
+							<div class="contact-map-frame">
+								<iframe 
+									title="Карта розташування Української Бібліотеки при Осередку"
+									src="https://maps.google.com/maps?q=700%20N%20Cedar%20Rd,%20Jenkintown,%20PA%2019046&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+									loading="lazy" 
+									referrerpolicy="no-referrer-when-downgrade">
+								</iframe>
+							</div>
+						</div>
+					</div>
+				</div>
+
 			</div>
-			<!--************************************
-					Contact Us End
-			*************************************-->
 		</main>
 		<!--************************************
 				Main End
