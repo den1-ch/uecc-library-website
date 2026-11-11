@@ -1183,7 +1183,18 @@ body.footer-variant-2 .tg-footer .tg-copyright {
   font-size: 14px;
   color: #0f172a;
   box-shadow: none;
+  text-transform: none !important;
   transition: all 0.2s ease;
+}
+
+.contact-form-panel .form-control::placeholder,
+.contact-form-panel .form-control::-webkit-input-placeholder,
+.contact-form-panel .form-control:-moz-placeholder,
+.contact-form-panel .form-control::-moz-placeholder,
+.contact-form-panel .form-control:-ms-input-placeholder {
+  text-transform: none !important;
+  color: #94a3b8 !important;
+  opacity: 1 !important;
 }
 
 .contact-form-panel textarea.form-control {
