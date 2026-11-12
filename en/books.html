@@ -120,10 +120,10 @@
 			<!-- Sort Filter -->
 			<div class="md:col-span-4 flex gap-2">
 				<select id="sort-filter" class="w-full py-2.5 px-3 bg-white border border-slate-300 rounded-lg shadow-sm text-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-[#77b748] focus:border-transparent">
-					<option value="author-asc">Сортувати: Автор (А–Я)</option>
-					<option value="author-desc">Сортувати: Автор (Я–А)</option>
-					<option value="title-asc">Сортувати: Назва (А–Я)</option>
-					<option value="title-desc">Сортувати: Назва (Я–А)</option>
+					<option value="author-asc">Sort: Author (A–Z)</option>
+					<option value="author-desc">Sort: Author (Z–A)</option>
+					<option value="title-asc">Sort: Title (A–Z)</option>
+					<option value="title-desc">Sort: Title (Z–A)</option>
 				</select>
 			</div>
 		</div>
@@ -135,7 +135,7 @@
 					<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
 					<path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
 				</svg>
-				<span>Завантаження каталогу книг...</span>
+				<span>Loading book catalog...</span>
 			</div>
 		</div>
 
@@ -197,7 +197,7 @@
 			const catalogCount = document.getElementById('catalog-count');
 
 			// Fetch decoupled JSON data
-			fetch('data/catalog.json')
+			fetch('../data/catalog.json')
 				.then(response => {
 					if (!response.ok) throw new Error('Catalog data not found');
 					return response.json();
@@ -213,16 +213,16 @@
 					console.error('Error loading catalog:', err);
 					tableContainer.innerHTML = `
 						<div class="p-8 text-center text-red-600 bg-red-50 rounded-lg">
-							<p class="font-semibold">Не вдалося завантажити каталог книг.</p>
-							<p class="text-sm mt-1 text-red-500">Спробуйте оновити сторінку пізніше.</p>
+							<p class="font-semibold">Unable to load the book catalog.</p>
+							<p class="text-sm mt-1 text-red-500">Please refresh the page or try again later.</p>
 						</div>
 					`;
-					catalogCount.textContent = 'Помилка завантаження';
+					catalogCount.textContent = 'Loading error';
 				});
 
 			function updateCount() {
 				if (catalogCount) {
-					catalogCount.textContent = `${filteredBooks.length.toLocaleString('uk-UA')} книг`;
+					catalogCount.textContent = `${filteredBooks.length.toLocaleString('en-US')} books`;
 				}
 			}
 
@@ -259,8 +259,8 @@
 				if (dataSlice.length === 0) {
 					tableContainer.innerHTML = `
 						<div class="p-12 text-center text-slate-500">
-							<p class="text-base font-semibold text-slate-700">Нічого не знайдено</p>
-							<p class="text-sm text-slate-500 mt-1">Спробуйте змінити пошуковий запит або перевірити написання.</p>
+							<p class="text-base font-semibold text-slate-700">No books found</p>
+							<p class="text-sm text-slate-500 mt-1">Try modifying your search keywords or check spelling.</p>
 						</div>
 					`;
 					return;
@@ -286,8 +286,8 @@
 							<thead class="bg-slate-100/80 border-b border-slate-200 text-xs uppercase font-semibold text-slate-600 tracking-wider">
 								<tr>
 									<th class="px-5 py-3 w-16 text-center">#</th>
-									<th class="px-5 py-3 sm:w-1/3">Автор</th>
-									<th class="px-5 py-3">Назва книжки</th>
+									<th class="px-5 py-3 sm:w-1/3">Author</th>
+									<th class="px-5 py-3">Book Title</th>
 								</tr>
 							</thead>
 							<tbody class="divide-y divide-slate-100">
@@ -302,7 +302,7 @@
 				const totalPages = Math.ceil(filteredBooks.length / rowsPerPage) || 1;
 				if (filteredBooks.length <= rowsPerPage) {
 					paginationContainer.innerHTML = `
-						<span class="text-slate-500 text-xs">Показано ${filteredBooks.length} з ${filteredBooks.length} записів</span>
+						<span class="text-slate-500 text-xs">Showing ${filteredBooks.length} of ${filteredBooks.length} records</span>
 						<span></span>
 					`;
 					return;
@@ -313,14 +313,14 @@
 
 				paginationContainer.innerHTML = `
 					<div class="text-slate-500 text-xs">
-						Сторінка <strong class="text-slate-800 font-semibold">${currentPage}</strong> з <strong class="text-slate-800 font-semibold">${totalPages}</strong>
-						<span class="ml-1 text-slate-400">(${filteredBooks.length} знайдено)</span>
+						Page <strong class="text-slate-800 font-semibold">${currentPage}</strong> of <strong class="text-slate-800 font-semibold">${totalPages}</strong>
+						<span class="ml-1 text-slate-400">(${filteredBooks.length} found)</span>
 					</div>
 					<div class="flex items-center space-x-1">
 						<button id="btn-first" class="px-2.5 py-1.5 rounded border border-slate-300 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 ${isFirst ? 'btn-disabled' : ''}" ${isFirst ? 'disabled' : ''}>«</button>
-						<button id="btn-prev" class="px-3 py-1.5 rounded border border-slate-300 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 ${isFirst ? 'btn-disabled' : ''}" ${isFirst ? 'disabled' : ''}>‹ Назад</button>
+						<button id="btn-prev" class="px-3 py-1.5 rounded border border-slate-300 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 ${isFirst ? 'btn-disabled' : ''}" ${isFirst ? 'disabled' : ''}>‹ Back</button>
 						<span class="px-3 py-1.5 text-xs font-semibold text-slate-700 bg-emerald-50 border border-emerald-300 rounded">${currentPage}</span>
-						<button id="btn-next" class="px-3 py-1.5 rounded border border-slate-300 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 ${isLast ? 'btn-disabled' : ''}" ${isLast ? 'disabled' : ''}>Вперед ›</button>
+						<button id="btn-next" class="px-3 py-1.5 rounded border border-slate-300 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 ${isLast ? 'btn-disabled' : ''}" ${isLast ? 'disabled' : ''}>Next ›</button>
 						<button id="btn-last" class="px-2.5 py-1.5 rounded border border-slate-300 bg-white hover:bg-slate-50 text-xs font-medium text-slate-700 ${isLast ? 'btn-disabled' : ''}" ${isLast ? 'disabled' : ''}>»</button>
 					</div>
 				`;
