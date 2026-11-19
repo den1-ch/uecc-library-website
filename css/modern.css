@@ -1895,3 +1895,28 @@ button.tg-btn,
 .gallery-modal-close:hover {
   transform: scale(1.2);
 }
+
+/* ==========================================================================
+   Preview-only controls (language switcher + color palette)
+   Hidden by default; shown when the site is opened with ?preview=1
+   (see js/theme-switcher.js). Use ?preview=0 to turn it off again.
+   ========================================================================== */
+.lang-switcher-pill,
+.theme-palette-toggle,
+li:has(> .lang-switcher-pill),
+li:has(> .theme-palette-toggle) {
+  display: none !important;
+}
+
+html.preview-mode .lang-switcher-pill {
+  display: inline-flex !important;
+}
+
+html.preview-mode .theme-palette-toggle {
+  display: inline-flex !important;
+}
+
+html.preview-mode li:has(> .lang-switcher-pill),
+html.preview-mode li:has(> .theme-palette-toggle) {
+  display: list-item !important;
+}

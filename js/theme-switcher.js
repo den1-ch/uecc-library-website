@@ -33,12 +33,39 @@
     applyTheme(themes[nextIndex].id);
   };
 
-  var saved = localStorage.getItem('library-color-theme') || 'theme-classic';
-  if (document.body) {
-    applyTheme(saved);
-  } else {
-    document.addEventListener('DOMContentLoaded', function() {
+  // Preview mode: language switcher + color palette are visible only when the
+  // site is opened with ?preview=1 (remembered in this browser).
+  // ?preview=0 turns it off again. Default (public) palette: classic #77b748.
+  function isPreview() {
+    try {
+      var param = new URLSearchParams(window.location.search).get('preview');
+      if (param === '1' || param === 'true') localStorage.setItem('library-preview', '1');
+      if (param === '0' || param === 'false') localStorage.removeItem('library-preview');
+      return localStorage.getItem('library-preview') === '1';
+    } catch (e) {
+      return false;
+    }
+  }
+
+  var preview = isPreview();
+  document.documentElement.classList.toggle('preview-mode', preview);
+
+  var saved = preview
+    ? (localStorage.getItem('library-color-theme') || 'theme-classic')
+    : 'theme-classic';
+
+  function init() {
+    if (preview) {
       applyTheme(saved);
-    });
+    } else {
+      // Public visitors always get the classic green; ignore any saved palette.
+      document.body.classList.remove('theme-emerald', 'theme-indigo', 'theme-terracotta');
+    }
+  }
+
+  if (document.body) {
+    init();
+  } else {
+    document.addEventListener('DOMContentLoaded', init);
   }
 })();
