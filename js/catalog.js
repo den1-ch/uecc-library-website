@@ -53,7 +53,7 @@
 	// ---------- Стан ----------
 	let books = [];
 	let genres = [];
-	let hasGenres = false, hasYears = false, hasCovers = false;
+	let hasGenres = false, hasYears = false, hasCovers = false, hasPages = false;
 	const state = {
 		q: qs.get('q') || '',
 		sort: qs.get('sort') || 'author-asc',
@@ -94,6 +94,7 @@
 	function prepare(data) {
 		const raw = Array.isArray(data) ? data : data.books;
 		genres = Array.isArray(data) ? [] : (data.genres || []);
+		hasPages = !Array.isArray(data) && data.bookPages === true;
 		books = raw.map((r) => {
 			const b = Array.isArray(data)
 				? { code: null, title: r.title || '', author: r.author || '' }
@@ -151,6 +152,11 @@
 		return `<div class="w-full h-full flex items-center justify-center p-3 text-center text-sm font-semibold text-white" style="background:linear-gradient(135deg,hsl(${h},35%,38%),hsl(${(h + 40) % 360},40%,28%))">${esc(b.title.slice(0, 60))}</div>`;
 	}
 
+	function titleHtml(b) {
+		const t = esc(b.title || '—');
+		return hasPages && b.code ? `<a class="hover:underline hover:text-[#5c9435]" href="book/${esc(b.code)}.html">${t}</a>` : t;
+	}
+
 	function seriesLine(b) {
 		if (!b.series && !b.volume) return '';
 		const txt = b.series ? `${b.series}${b.volume ? `, кн. ${b.volume}` : ''}` : `кн. ${b.volume}`;
@@ -177,7 +183,7 @@
 					<div class="aspect-[2/3] rounded-lg overflow-hidden shadow-sm border border-slate-200 bg-slate-100">
 						${b.cover && b.code ? `<img src="images/covers/thumb/${esc(b.code)}.jpg" alt="${esc(b.title)}" loading="lazy" decoding="async" width="400" height="600" class="w-full h-full object-cover">` : placeholder(b)}
 					</div>
-					<div class="mt-2 text-sm font-semibold text-slate-900 leading-snug">${esc(b.title || '—')}</div>
+					<div class="mt-2 text-sm font-semibold text-slate-900 leading-snug">${titleHtml(b)}</div>
 					<div class="text-xs text-slate-600">${esc(b.author || '—')}</div>
 					${meta(b)}
 				</div>`).join('')}</div>`;
@@ -187,7 +193,7 @@
 			<tr class="hover:bg-slate-50 transition border-b border-slate-100 last:border-b-0">
 				<td class="px-5 py-3.5 text-xs font-mono text-slate-400 w-16 text-center select-none">${startIndex + i + 1}</td>
 				<td class="px-5 py-3.5 font-semibold text-slate-900 text-sm whitespace-normal sm:w-1/3">${esc(b.author || '—')}</td>
-				<td class="px-5 py-3.5 text-slate-700 text-sm whitespace-normal leading-relaxed">${esc(b.title || '—')}${seriesLine(b)}${meta(b)}</td>
+				<td class="px-5 py-3.5 text-slate-700 text-sm whitespace-normal leading-relaxed">${titleHtml(b)}${seriesLine(b)}${meta(b)}</td>
 			</tr>`).join('');
 		el.table.innerHTML = `
 			<div class="overflow-x-auto">
