@@ -53,3 +53,7 @@ Thumbs.db
 /Книжки для дітей/
 data/v2-preview/
 build-preview/
+
+# Local QA bug reports & telemetry logs
+bug-reports/
+.logs/

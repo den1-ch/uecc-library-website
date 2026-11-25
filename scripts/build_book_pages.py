@@ -173,6 +173,7 @@ def render(d: dict, genres: list, nav: str, footer: str, same_author: list, same
 		else if (navigator.clipboard) {{ navigator.clipboard.writeText(location.href); this.textContent = 'Посилання скопійовано'; }}
 	}});
 	</script>
+	<script src="qa-bridge.js" defer></script>
 </body>
 </html>
 '''
