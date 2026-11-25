@@ -333,6 +333,7 @@
     var ctx = canvas.getContext('2d');
 
     ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
 
     // Пунктирна рамка навколо елемента під кліком
     if (targetRect && targetRect.width > 0 && targetRect.height > 0) {

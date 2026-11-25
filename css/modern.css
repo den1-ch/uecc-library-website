@@ -1920,3 +1920,22 @@ html.preview-mode li:has(> .lang-switcher-pill),
 html.preview-mode li:has(> .theme-palette-toggle) {
   display: list-item !important;
 }
+
+/* ==========================================================================
+   Interactive "Останні надходження" book cards
+   ========================================================================== */
+.tg-newreleasebooks .tg-postbook {
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.tg-newreleasebooks .tg-postbook:hover {
+  border-color: rgba(119, 183, 72, 0.45);
+}
+
+.tg-newreleasebooks .tg-postbook.is-selected {
+  border-color: var(--color-primary, #77b748) !important;
+  box-shadow: 0 8px 22px rgba(119, 183, 72, 0.2) !important;
+}
