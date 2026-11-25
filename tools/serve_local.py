@@ -3,7 +3,7 @@
 Локальний dev-сервер сайту з підтримкою QA баг-репортера (без сторонніх залежностей).
 
 Запуск:
-  python3 tools/serve_local.py               # порт 8080, слухає 0.0.0.0 (LAN + localhost)
+  python3 tools/serve_local.py               # порт 8090, слухає 0.0.0.0 (LAN + localhost)
   python3 tools/serve_local.py --port 3000
 
 Ендпоїнти QA:
@@ -226,7 +226,7 @@ class QADevHandler(SimpleHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description="Локальний dev-сервер із QA баг-репортером")
     parser.add_argument("--host", default="0.0.0.0", help="Адреса прив'язки (за замовчуванням 0.0.0.0)")
-    parser.add_argument("--port", type=int, default=8080, help="Порт (за замовчуванням 8080)")
+    parser.add_argument("--port", type=int, default=8090, help="Порт (за замовчуванням 8090)")
     args = parser.parse_args()
 
     server = ThreadingHTTPServer((args.host, args.port), QADevHandler)
