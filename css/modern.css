@@ -306,6 +306,11 @@ h1, h2, h3, h4, h5, h6 {
   display: block !important;
 }
 
+.owl-nav.disabled,
+.owl-dots.disabled {
+  display: none !important;
+}
+
 .owl-nav .owl-prev,
 .owl-nav .owl-next,
 .owl-nav .tg-btnround,
