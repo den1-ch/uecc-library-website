@@ -574,54 +574,117 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary) !important;
 }
 
-/* Clean, Fully Visible Book Covers (Never Cut) */
+/* Clean 3D Book Covers (no top/bottom bars, realistic 3D page edge on hover) */
 .tg-featureimg {
   width: 100% !important;
-  padding: 12px 12px 0 12px !important;
+  padding: 14px 18px 8px 14px !important;
   float: none !important;
+  overflow: visible !important;
+  perspective: 900px !important;
+}
+
+.tg-postbook:hover .tg-featureimg {
+  padding: 14px 18px 8px 14px !important;
 }
 
 .tg-bookimg {
   width: 100% !important;
-  height: 260px !important;
-  position: relative;
-  overflow: hidden;
-  border-radius: var(--radius-sm);
-  background: #f8fafc !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+  height: auto !important;
+  aspect-ratio: 7 / 10 !important;
+  position: relative !important;
+  overflow: visible !important;
+  background: transparent !important;
+  display: block !important;
+  transform-style: preserve-3d !important;
+  transform-origin: left center !important;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+/* 3D right side of the book (page edges) */
+.tg-bookimg::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 2px !important;
+  bottom: 2px !important;
+  left: 100% !important;
+  width: 22px !important;
+  background:
+    linear-gradient(to right, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.08) 100%),
+    repeating-linear-gradient(to right, #faf7f2 0px, #faf7f2 2px, #e2ddd3 2px, #e2ddd3 3px) !important;
+  border-top: 1px solid #d6d0c4 !important;
+  border-bottom: 1px solid #d6d0c4 !important;
+  border-right: 2px solid #475569 !important;
+  transform-origin: left center !important;
+  transform: rotateY(90deg) !important;
+  pointer-events: none !important;
+}
+
+/* 3D back cover shadow plane */
+.tg-bookimg::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: #334155 !important;
+  border-radius: 2px 5px 5px 2px !important;
+  transform: translateZ(-22px) !important;
+  box-shadow: 10px 14px 22px rgba(15, 23, 42, 0.24) !important;
+  opacity: 0 !important;
+  transition: opacity 0.35s ease !important;
+  pointer-events: none !important;
+}
+
+.tg-postbook:hover .tg-bookimg {
+  transform: rotateY(-28deg) !important;
+}
+
+.tg-postbook:hover .tg-bookimg::before {
+  opacity: 1 !important;
 }
 
 .tg-frontcover {
   width: 100% !important;
   height: 100% !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+  position: relative !important;
+  display: block !important;
+  background: #ffffff !important;
+  border-radius: 2px 5px 5px 2px !important;
+  overflow: hidden !important;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.14) !important;
+  transform: translateZ(0) !important;
+}
+
+.tg-frontcover::before {
+  top: 0 !important;
+  left: 0 !important;
+  width: 16px !important;
+  height: 100% !important;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.22) 0%, rgba(255, 255, 255, 0.22) 25%, rgba(0, 0, 0, 0.08) 55%, rgba(0, 0, 0, 0) 100%) !important;
+  pointer-events: none !important;
 }
 
 .tg-frontcover img {
+  width: 100% !important;
+  height: 100% !important;
   max-width: 100% !important;
   max-height: 100% !important;
-  width: auto !important;
-  height: auto !important;
   object-fit: contain !important;
   display: block !important;
-  margin: auto !important;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
-  border-radius: 4px;
+  margin: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
 }
 
-/* Ensure Carousel covers in 'Рекомендовані нами' are not clipped */
+/* Carousel covers in 'Читачі рекомендують' use the same clean 3D proportions */
 .tg-pickedbyauthorslider .tg-bookimg {
-  height: 270px !important;
+  height: auto !important;
+  max-width: 185px !important;
+  margin: 0 auto !important;
   background: transparent !important;
 }
 
 .tg-pickedbyauthorslider .tg-featureimg {
   border-bottom: none !important;
-  padding: 16px 16px 0 16px !important;
+  padding: 16px 20px 10px 16px !important;
 }
 
 .tg-pickedbyauthorslider .tg-postbook {
