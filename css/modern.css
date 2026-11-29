@@ -2076,3 +2076,169 @@ html.preview-mode li:has(> .theme-palette-toggle) {
   border-color: var(--color-primary, #77b748) !important;
   box-shadow: 0 8px 22px rgba(119, 183, 72, 0.2) !important;
 }
+
+/* ==========================================================================
+   Events Page: Year Filter, Equal-Height Grid, Date Row & Status Badges
+   ========================================================================== */
+.events-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.events-year-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.events-year-btn:hover {
+  border-color: var(--color-primary, #77b748);
+  color: var(--color-primary-dark, #5c9435);
+}
+
+.events-year-btn.active {
+  background: var(--color-primary, #77b748);
+  border-color: var(--color-primary, #77b748);
+  color: #ffffff;
+}
+
+.events-year-count {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+}
+
+.events-year-btn.active .events-year-count {
+  background: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+@media (max-width: 991px) {
+  .events-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.events-grid .event-card {
+  margin-bottom: 0 !important;
+}
+
+.event-card-date-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.event-card-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.event-card-date i {
+  color: var(--color-primary, #77b748);
+}
+
+.event-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.event-status-upcoming {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.event-status-today {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.event-status-past {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.event-card-figure--placeholder {
+  cursor: default !important;
+  background: linear-gradient(135deg, #f0f9ec 0%, #e4f3dc 100%) !important;
+}
+
+.event-card-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 16px;
+  gap: 6px;
+}
+
+.event-placeholder-year {
+  font-family: 'Plus Jakarta Sans', var(--font-sans);
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-primary-dark, #5c9435);
+  opacity: 0.9;
+}
+
+.event-placeholder-date {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.event-placeholder-hint {
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.events-empty-msg {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 36px 16px;
+  color: #64748b;
+  font-size: 15px;
+}
