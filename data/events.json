@@ -93,15 +93,16 @@
     "date": "2026-06-20",
     "dateLabel": "20 червня 2026",
     "dateLabelEn": "June 20, 2026",
-    "title": "Показ документального фільму «Солдати пісні»",
+    "time": "17:00",
+    "title": "Показ документального фільму «Солдати пісні» (Soldiers of Song)",
     "titleEn": "Documentary Screening: \"Soldiers of Song\"",
     "category": "Кінопоказ",
     "categoryEn": "Screening",
     "location": "УОКЦ",
     "locationEn": "UECC",
-    "image": null,
-    "description": "Спеціальний показ документального фільму «Солдати пісні» про силу української музики під час війни.",
-    "descriptionEn": "Special screening of \"Soldiers of Song\", a documentary about the power of Ukrainian music in wartime."
+    "image": "images/events/soldiers-of-song-2026.jpg",
+    "description": "Показ документального фільму Раяна Сміта «Soldiers of Song» («Солдати пісні») про українських музикантів і силу музики під час війни. Вхід вільний.",
+    "descriptionEn": "Free screening of Ryan Smith's documentary \"Soldiers of Song\" about Ukrainian musicians and the power of music in wartime."
   },
   {
     "date": "2026-05-31",
