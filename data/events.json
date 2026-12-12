@@ -359,15 +359,16 @@
     "date": "2024-02-11",
     "dateLabel": "11 лютого 2024",
     "dateLabelEn": "February 11, 2024",
+    "time": "14:00",
     "title": "Вечір із творчою родиною Горових — Русланом та Людмилою",
     "titleEn": "Evening with Ruslan and Liudmyla Horovyi",
     "category": "Зустріч",
     "categoryEn": "Meeting",
-    "location": "УОКЦ",
-    "locationEn": "UECC",
-    "image": null,
-    "description": "Творчий вечір та тепла зустріч громади з Русланом і Людмилою Горовими.",
-    "descriptionEn": "A creative evening and community gathering with Ukrainian authors Ruslan and Liudmyla Horovyi."
+    "location": "УОКЦ, кімн. ім. Куземського",
+    "locationEn": "UECC, Kuzemsky Room",
+    "image": "images/events/horovi-2024.jpg",
+    "description": "Творчий вечір та тепла зустріч громади з Русланом і Людмилою Горовими. Вхід вільний.",
+    "descriptionEn": "A creative evening and community gathering with Ukrainian authors Ruslan and Liudmyla Horovyi. Free admission."
   },
   {
     "date": "2023-12-17",
@@ -497,5 +498,20 @@
     "image": null,
     "description": "Творча зустріч громади з Андреєю Одежинською в Українській Бібліотеці при УОКЦ.",
     "descriptionEn": "Community meeting with Andrea Odezynska at the Ukrainian Library at UECC."
+  },
+  {
+    "date": "2021-12-18",
+    "dateLabel": "18 грудня 2021",
+    "dateLabelEn": "December 18, 2021",
+    "time": "15:00",
+    "title": "Презентація книжки отця Генрі Ноуена «Українські Щоденники»",
+    "titleEn": "Book Presentation: Fr. Henri Nouwen's \"Ukrainian Diaries\"",
+    "category": "Презентація",
+    "categoryEn": "Book Launch",
+    "location": "УОКЦ, кімн. ім. Куземського",
+    "locationEn": "UECC, Kuzemsky Room",
+    "image": "images/events/henri-nouwen-ukrainian-diaries.jpg",
+    "description": "Презентація книжки отця Генрі Ноуена «Українські Щоденники» за участі Митрополита Бориса Ґудзяка та упорядниці й перекладачки Мар’яни Карапінки (модератор — диякон Володимир Радько).",
+    "descriptionEn": "Presentation of Fr. Henri Nouwen's \"Ukrainian Diaries\" with Metropolitan Borys Gudziak and editor/translator Mariana Karapinka, moderated by Deacon Volodymyr Radko."
   }
 ]
